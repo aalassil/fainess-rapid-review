@@ -1,0 +1,10 @@
+Paper ID,Title,Authors,Year,Venue,Paper Source
+P1,Software Fairness: An Analysis and Survey,"E. Soremekun, M. Papadakis, M. Cordy, Y. Le Traon",2022,arXiv / ACM Computing Surveys,Seed paper (also found in google scholar prompt)
+P2,Practitioner Insights on Fairness Requirements in the AI Development Life Cycle: An Interview Study,"C. Boufaied, T. Nguyen, R. de Souza Santos",2025,arXiv preprint (cs.SE),Seed paper (also found in google scholar prompt)
+P3,RAID: A Framework for Embedding Responsible and Inclusive AI in Agile Software Development,"B. Suranto, C. Arora, R. Lal",2025,IEEE,Seed paper (also found in IEEE prompt)
+P4,ReFAIR: Toward a Context-Aware Recommender for Fairness Requirements Engineering,"C. Ferrara, F. Casillo, C. Gravino, A. De Lucia, F. Palomba",2024,IEEE/ACM ICSE,Seed paper (also found in all three prompts)
+P5,Making ethics practical: User stories as a way of implementing ethical consideration in Software Engineering,"E. Halme, M. Jantunen, V. Vakkuri, K.-K. Kemell, P. Abrahamsson",2024,Information and Software Technology (Vol. 167),Seed paper (not found in any of the three prompts)
+P6,Responsible AI Question Bank for Risk Assessment,"S. U. Lee, H. Perera, Y. Liu, B. Xia, Q. Lu, L. Zhu, O. Salvado, J. Whittle",2026,ACM Computing Surveys ,ACM prompt
+P7,Towards Systematic Specification and Verification of Fairness Requirements: A Position Paper,"Q. Ramadan, J. Ruohonen, A. Tiwari, A. Alami, Z. Boukhers",2025,IEEE 33rd Int. Requirements Engineering Conference Workshops (REW),Google Scholar prompt
+P8,"A systematic exploration of fairness requirements, modeling, and operationalization in engineering AI-based software systems","S. P. Caetano, S.-W. Lee",2026,Journal of Systems and Software (Vol. 243),Google Scholar prompt
+P9,Bridging Theory and Practice: Ethical AI User Story Generator - Translating Ethical AI Requirements into Ethical User Stories,"J. Rossi, E. Canedo, P. Abrahamsson, J. Siqueira de Cerqueira, F. Freitas Mendes",2026,IEEE/ACM 48th ICSE-Companion (Poster),ACM prompt

@@ -1,0 +1,13 @@
+Database,Search String Used,Total Results Found,Papers Kept,Link
+IEEE Xplore ,"((""requirements engineering"" OR ""user story"" OR ""user stories"" OR ""acceptance criteria"") AND (""fairness"" OR ""algorithmic bias"" OR ""responsible AI"" OR ""ethical AI"") AND (""software"" OR ""machine learning"" OR ""artificial intelligence""))","65 Total Results
+3 pages
+Page 1 (1-25)
+Sorted by Relevance",2,https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&matchBoolean=true&queryText=((%22requirements%20engineering%22%20OR%20%22user%20story%22%20OR%20%22user%20stories%22%20OR%20%22acceptance%20criteria%22%20OR%20%22definition%20of%20done%22%20OR%20%22backlog%22)%20AND%20(%22fairness%22%20OR%20%22algorithmic%20bias%22%20OR%20%22responsible%20AI%22%20OR%20%22ethical%20AI%22)%20AND%20(%22software%22%20OR%20%22machine%20learning%22%20OR%20%22artificial%20intelligence%22))&highlight=true&returnType=SEARCH&matchPubs=true&ranges=2022_2026_Year&returnFacets=ALL&refinements=ContentType:Conferences&refinements=ContentType:Journals
+ACM Digital Library,"[[All: ""requirements engineering""] OR [All: ""user story""] OR [All: ""user stories""] OR [All: ""acceptance criteria""]] AND [[All: ""fairness""] OR [All: ""algorithmic bias""] OR [All: ""responsible ai""] OR [All: ""ethical ai""]] AND [[All: ""software""] OR [All: ""machine learning""] OR [All: ""artificial intelligence""]] AND [E-Publication Date: (01/01/2022 TO 12/31/2026)]","749 Total Results
+7 pages
+Page 1 (1-50)
+Sorted by Recency",3,https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=AllField&text1=%28%28%22requirements+engineering%22+OR+%22user+story%22+OR+%22user+stories%22+OR+%22acceptance+criteria%22%29+AND+%28%22fairness%22+OR+%22algorithmic+bias%22+OR+%22responsible+AI%22+OR+%22ethical+AI%22%29+AND+%28%22software%22+OR+%22machine+learning%22+OR+%22artificial+intelligence%22%29%29&AfterMonth=1&AfterYear=2022&BeforeMonth=12&BeforeYear=2026&startPage=0&pageSize=50
+Google Scholar,"(""user stories"" OR ""acceptance criteria"" OR ""requirements engineering"") (""software fairness"" OR ""fairness requirements"") (""agile"" OR ""AI"")","258 Total Results
+10 pages
+Page 1 (1-10)
+Sorted by Relevance",6,"https://scholar.google.com/scholar?as_ylo=2022&q=(%22user+stories%22+OR+%22acceptance+criteria%22+OR+%22requirements+engineering%22)+(%22software+fairness%22+OR+%22fairness+requirements%22)+(%22agile%22+OR+%22AI%22)&hl=en&as_sdt=0,5"

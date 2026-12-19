@@ -1,0 +1,6 @@
+Database,Total Hits,Screened (Page 1),Sort Order,New Papers Kept,Seed Papers Re-Identified
+IEEE Xplore,65,25,Relevance,0,"2 (P3, P4)"
+ACM Digital Library,749,50,Recency,"2 (P6, P9)",1 (P4)
+Google Scholar,258,10,Relevance,"2 (P7, P8)","3 (P1, P2, P4)"
+Initial seed set,0,5,-,5 (P1–P5),-
+Total,"1,072",90,,9 Primary Studies,4/5 (80% recall)
